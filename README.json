@@ -233,7 +233,7 @@
                 "open_issues": 7,
                 "owner": "rzmt",
                 "repo": "logos-bancos-br",
-                "stars": 24,
+                "stars": 25,
                 "topics": [
                   "bacen",
                   "banco-central",
@@ -381,7 +381,7 @@
                 "id": 1358379712,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T19:11:01Z",
+                "last_commit": "2026-11-28T17:46:57Z",
                 "open_issues": 1,
                 "owner": "stackin-io",
                 "repo": "data-source",
@@ -416,7 +416,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:15:41.918Z",
+    "last_updated": "2026-11-29T07:49:35.596Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of Brazilian datasets for anyone interested in studying the country.",
