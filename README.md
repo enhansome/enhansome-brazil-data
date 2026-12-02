@@ -6,9 +6,9 @@
 
 # What is it?
 
-<img src="images/us-icon.png" height=20> **awesome-brazil-data** is a curated list of Brazilian datasets for anyone interested in studying the country. It is part of the movement [awesome on GitHub](https://github.com/sindresorhus/awesome) ⭐ 545,829 | 🐛 102 | 📅 2026-09-02. All contributions are very welcome.
+<img src="images/us-icon.png" height=20> **awesome-brazil-data** is a curated list of Brazilian datasets for anyone interested in studying the country. It is part of the movement [awesome on GitHub](https://github.com/sindresorhus/awesome) ⭐ 546,537 | 🐛 102 | 📅 2026-09-02. All contributions are very welcome.
 
-<img src="images/brazil-icon.png" height=20> **awesome-brazil-data** é uma lista de dados relacionados ao Brasil pra qualquer pessoa interessada em estudar o país. Ela é parte do movimento [awesome on GitHub](https://github.com/sindresorhus/awesome) ⭐ 545,829 | 🐛 102 | 📅 2026-09-02. Qualquer contribuição é muito bem vinda.
+<img src="images/brazil-icon.png" height=20> **awesome-brazil-data** é uma lista de dados relacionados ao Brasil pra qualquer pessoa interessada em estudar o país. Ela é parte do movimento [awesome on GitHub](https://github.com/sindresorhus/awesome) ⭐ 546,537 | 🐛 102 | 📅 2026-09-02. Qualquer contribuição é muito bem vinda.
 
 ## Contributing
 
@@ -56,35 +56,23 @@ To the extent possible under law, all contributors have waived all copyright and
 ## Brasil
 
 * [GeoBR](https://github.com/ipea/geobr) ⭐ 975 | 🐛 18 | 🌐 Python | 📅 2026-11-09 — Coleção de GeoPackage de estados, cidades, municípios (Python, R)
-* [geodata-br](https://github.com/tbrugz/geodata-br) ⭐ 917 | 🐛 21 | 📅 2026-11-30 — Perímetros dos munícipios brasileiros por estado (GeoJSON).
-* [br-atlas](https://github.com/carolinabigonha/br-atlas) ⭐ 139 | 🐛 1 | 🌐 Makefile | 📅 2022-04-05 — TopoJSON de mapas do Brasil criados automaticamente dos dados IBGE.
-* [openfootball/br-brazil](https://github.com/openfootball/br-brazil) ⭐ 93 | 🐛 0 | 📅 2026-10-20 — Dados do campeonato brasileiro.
-* [places.br](https://github.com/paulofreitas/places.br) ⭐ 73 | 🐛 4 | 🌐 Python | 📅 2018-07-11 — Dados geográficos.
 * [congressbr](https://github.com/RobertMyles/congressbr) ⭐ 47 | 🐛 5 | 🌐 R | 📅 2020-07-14 — Dados do senado federal e câmara dos deputados (R).
 * [flora](https://github.com/gustavobio/flora) ⭐ 31 | 🐛 6 | 🌐 R | 📅 2024-01-12 — Dados da flora brasileira (R).
-* [gis-dataset-brasil](https://github.com/fititnt/gis-dataset-brasil) ⚠️ Archived — Coleção de shapefiles, GeoJSON e TopoJSON no Brasil.
 * [logos-bancos-br](https://github.com/rzmt/logos-bancos-br) ⭐ 25 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-30 — Logos de instituições financeiras do Brasil (JavaScript).
 * [Infraero](https://github.com/ehrhardt/Infraero) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2019-08-12 — Dados da Infraero (Python).
-* [Sotaque Brasileiro](https://github.com/sotaque-brasileiro/sotaque-brasileiro/releases) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2023-05-02 — Base de dados colaborativa para estudo de regionalismos através da voz.
-* [BrazilianFootball](https://github.com/DiSiqueira/BrazilianFootball) ⭐ 6 | 🐛 0 | 🌐 Go | 📅 2017-04-02 — Dados de futebol (shell script).
+* [INMET](https://github.com/JuliaClimate/INMET.jl) ⭐ 17 | 🐛 0 | 🌐 Julia | 📅 2026-11-30 — Dados de estações meteorológicas do Brasil produzidos pelo INMET (Julia)
 * [DeBRief.jl](https://github.com/dantebertuzzi/DeBRief.jl) ⭐ 3 | 🐛 0 | 🌐 Julia | 📅 2026-10-11 — Estatísticas de crime e violência publicadas pelo ministério da justiça e segurança pública (Julia).
-* [stackin-io/data-source](https://github.com/stackin-io/data-source) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-12-01 — Publicações oficiais dos documentos fiscais eletrônicos brasileiros.
+* [stackin-io/data-source](https://github.com/stackin-io/data-source) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-02 — Publicações oficiais dos documentos fiscais eletrônicos brasileiros.
 * [QEdu](http://www.qedu.org.br) — Dados de educação.
-* [TIC Pesquisas](http://cetic.br/pesquisas) — Pesquisas sobre educação, saúde, etc.
 * [IBGE](http://www.ibge.gov.br) — Dados do Instituto brasileiro de geografia e estatística.
-* [Datapedia](http://www.datapedia.info) — Dados organizados por região.
 * [INPE](https://data.inpe.br) — Dados de clima.
 * [Dados Abertos Brasil](https://dados.gov.br) — Portal dos dados abertos do Brasil, com conjuntos de dados governamentais.
 * [Câmara dos Deputados](https://dadosabertos.camara.leg.br/swagger/api.html#staticfile) — Dados abertos da câmara dos deputados.
 * [E-Commerce](https://www.kaggle.com/olistbr/brazilian-ecommerce) — Dados de 100k pedidos realizados em marketplaces brasileiros entre 2016 e 2018.
 * [covid.saude.gov.br](https://covid.saude.gov.br) — Dados do COVID-19 por estados do Brasil.
-* [globalweather](https://globalweather.tamu.edu) — Dados de clima em qualquer parte do mapa do Brasil.
 * [Mapbiomas](https://mapbiomas.org) — Dados de biomas no Brasil produzidos pelo Mapbiomas.
 * [Terrabrasilis](http://terrabrasilis.dpi.inpe.br/en/home-page) — Dados de monitoramento ambiental produzidos pelo INPE.
 * [DNIT](https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/dnit-geo) — Dados de estradas oficiais do Brasil produzidos pelo DNIT.
-* [INMET](https://github.com/JuliaClimate/GeoArtifacts.jl) — Dados de estações meteorológicas do Brasil produzidos pelo INMET (Julia)
-* [GADM](https://gadm.org) — Coleção de Shapefile de estados, cidades, municípios
-* [NaturalEarth](https://www.naturalearthdata.com) — Coleção de GeoJSON e GeoTIFF de estados, aeroportos, rios, etc.
 * [Crime Brasil](https://crimebrasil.com.br) — Dados de ocorrências criminais geocodificadas por bairro (RS), município (MG/RJ) e nacionais (PRF/DATASUS). API REST + CSV/Parquet, CC BY 4.0.
 * [ANP-TERRESTRE](https://reate.cprm.gov.br/anp/TERRESTRE) — Dados públicos de sísmica terrestre disponibilizados de forma gratuita pela ANP.
 * [OpendataSGB](https://opendata.sgb.gov.br/datasets) — Dados públicos do serviço geológico do Brasil.
@@ -172,4 +160,4 @@ To the extent possible under law, all contributors have waived all copyright and
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
